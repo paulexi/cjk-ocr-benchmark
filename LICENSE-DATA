@@ -6,5 +6,6 @@ repository. This work is published from Taiwan.
 
 Full legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
-The underlying texts are themselves public domain or excluded from copyright
-(see README.md, "Text sources").
+This waiver covers our own contribution (rendering, layout, degradation and the
+ground-truth files). The underlying texts are public domain or excluded from
+copyright (see README.md, "Text sources", and ja_sources.json).

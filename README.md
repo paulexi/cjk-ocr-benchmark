@@ -24,9 +24,22 @@ Character error rate (CER) after NFKC normalization with all whitespace removed:
   (statutes are excluded from copyright under Taiwan Copyright Act Art. 9)
 - PRC laws via [LawRefBook/laws](https://github.com/LawRefBook/laws)
   (laws are excluded from copyright under PRC Copyright Law Art. 5)
-- Aozora Bunko public-domain works via [aozorahack/aozorabunko_text](https://github.com/aozorahack/aozorabunko_text)
+- Japanese: original works by Natsume Soseki (d. 1916), Mori Ogai (d. 1922), Akutagawa Ryunosuke
+  (d. 1927) and Higuchi Ichiyo (d. 1896), each first published in 1930 or earlier, via
+  [aozorahack/aozorabunko_text](https://github.com/aozorahack/aozorabunko_text) (Aozora Bunko).
+  These are public domain in both Japan and the United States. Per-page sources (author, title,
+  year of first publication, Aozora file) are listed in `ja_sources.json`.
 
 Table cells are synthetic (random fragments of the Taiwan law text plus random numbers and dates).
+
+## Changelog
+
+- **2026-11-27 — Japanese pages v2.** The six Japanese pages were regenerated
+  (`scripts/gen_ja_v2.py`, same rendering and degradation as `scripts/gen.py`). The v1 pages
+  drew random Aozora Bunko texts, some first published after 1930: public domain in Japan, but
+  possibly still under copyright in the United States. v2 uses only works that are public
+  domain in both. Chinese pages are unchanged. Results measured on v1 Japanese pages are marked
+  as such in `RESULTS.md`.
 
 ## Rendering
 
@@ -42,4 +55,6 @@ Real documents are harder.
 ## License
 
 - Code (`scripts/`): MIT — see `LICENSE`.
-- Benchmark data (`images/`, `ground_truth/`): CC0 1.0 — see `LICENSE-DATA`.
+- Benchmark data (`images/`, `ground_truth/`): CC0 1.0 — see `LICENSE-DATA`. CC0 covers our own
+  contribution (rendering, degradation, ground-truth files); the underlying texts are public
+  domain or excluded from copyright as described under "Text sources".

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "jp_h_00",
+  "author": "森鴎外",
+  "title": "ぢいさんばあさん",
+  "first_published": 1915,
+  "aozora_file": "cards/000129/files/674_ruby_15357/674_ruby_15357.txt",
+  "font": "IPAGothic",
+  "size": 22
+ },
+ {
+  "id": "jp_h_01",
+  "author": "芥川龍之介",
+  "title": "南京の基督",
+  "first_published": 1920,
+  "aozora_file": "cards/000879/files/105_ruby_773/105_ruby_773.txt",
+  "font": "IPAGothic",
+  "size": 22
+ },
+ {
+  "id": "jp_h_02",
+  "author": "夏目漱石",
+  "title": "文芸は男子一生の事業とするに足らざる乎",
+  "first_published": 1908,
+  "aozora_file": "cards/000148/files/2681_ruby_6323/2681_ruby_6323.txt",
+  "font": "NotoSansJP",
+  "size": 28
+ },
+ {
+  "id": "jp_v_00",
+  "author": "芥川龍之介",
+  "title": "山鴫",
+  "first_published": 1921,
+  "aozora_file": "cards/000879/files/180_ruby_1300/180_ruby_1300.txt",
+  "font": "NotoSerifJP",
+  "size": 28
+ },
+ {
+  "id": "jp_v_01",
+  "author": "樋口一葉",
+  "title": "琴の音",
+  "first_published": 1893,
+  "aozora_file": "cards/000064/files/4529_ruby_27465/4529_ruby_27465.txt",
+  "font": "NotoSerifJP",
+  "size": 24
+ },
+ {
+  "id": "jp_v_02",
+  "author": "森鴎外",
+  "title": "なかじきり",
+  "first_published": 1917,
+  "aozora_file": "cards/000129/files/2049_ruby_19718/2049_ruby_19718.txt",
+  "font": "NotoSansJP",
+  "size": 26
+ }
+]
