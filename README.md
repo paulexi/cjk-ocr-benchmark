@@ -38,3 +38,8 @@ JPEG quality 30–55.
 
 Few font families; no handwriting, stamps, colored backgrounds or multi-column layouts.
 Real documents are harder.
+
+## License
+
+- Code (`scripts/`): MIT — see `LICENSE`.
+- Benchmark data (`images/`, `ground_truth/`): CC0 1.0 — see `LICENSE-DATA`.
