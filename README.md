@@ -4,6 +4,23 @@ A small, reproducible benchmark for OCR of Traditional Chinese, Simplified Chine
 documents, including vertical text and tables. Every page is rendered from known text, so the
 ground truth is exact (no manual transcription).
 
+## Headline results
+
+On the 10 Chinese pages, Apify Store OCR Actors score 25–87% character error rate; the open-source
+pipeline in this repo scores **0.6%**. The gap is largest on vertical Traditional Chinese (83–99%
+vs 2.3%) and on tables (19–94% vs 0.5%). Full tables, including Japanese and a Google Lens
+comparison, are in [`RESULTS.md`](RESULTS.md).
+
+## Try the pipeline
+
+The pipeline is packaged as an Apify Actor, so you can run it on your own scans or PDFs without
+installing anything:
+[CJK Document OCR — Vertical Text & Tables](https://apify.com/domiq/cjk-document-ocr)
+(pay per page; files are processed inside the run and never sent to a third-party OCR service).
+A ready-made example runs two of the vertical pages from this benchmark:
+[examples](https://apify.com/domiq/cjk-document-ocr/examples).
+Disclosure: the Actor is published by the maintainers of this benchmark.
+
 ## Contents
 
 - `images/` — 16 degraded "scanned" pages (JPEG), one per test case:
