@@ -1,0 +1,16 @@
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/cn_h_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/cn_h_01_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_h_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_h_01_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_h_02_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_v_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_v_01_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/jp_v_02_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_h_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_h_01_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_h_02_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_table_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_table_01_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_table_02_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_v_00_scan.jpg
+https://raw.githubusercontent.com/paulexi/cjk-ocr-benchmark/main/images/tw_v_01_scan.jpg
