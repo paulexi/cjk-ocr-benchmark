@@ -10,7 +10,8 @@ On the 10 Chinese pages, Apify Store OCR Actors score 4.9–87% character error 
 open-source pipeline in this repo scores **0.6%**. The gap is largest on vertical Traditional
 Chinese (18.8–99% vs 2.3%; Google Lens 36.6% on the tested page). On the 6 Japanese pages,
 the National Diet Library's open-source NDLOCR-Lite is the most accurate (1.0%; vertical 0.7%),
-ahead of Google Lens (2.0%) and our pipeline (2.5%); the other Store Actors score 9–84%.
+ahead of Google Lens (2.0%) and our earlier pipeline (2.5%); the other Store Actors score 9–84%.
+Since 2026-12-06 our pipeline sends Japanese pages to NDLOCR-Lite and scores the same 1.0%.
 Full tables are in [`RESULTS.md`](RESULTS.md).
 
 ## Try the pipeline
@@ -55,6 +56,8 @@ Table cells are synthetic (random fragments of the Taiwan law text plus random n
 ## Changelog
 
 - **2026-12-06 — NDLOCR-Lite added.** Run locally on all 16 pages; best on Japanese.
+  The Actor linked above now routes Japanese pages to NDLOCR-Lite (build 0.0.6) and scores the
+  same 1.0% on the Japanese pages; Chinese results are unchanged.
 
 - **2026-12-05 — Competitor reruns.** Added stfgdev/image-pdf-ocr (all 16 pages) and reran the
   other Actors and Google Lens on the Japanese v2 pages. The v1 Japanese results were removed

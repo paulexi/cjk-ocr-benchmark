@@ -9,6 +9,8 @@ bundled models on 2026-12-06 (`python ocr.py --sourcedir ...`, default settings,
 
 "ours" = RapidOCR 3.10 (PP-OCRv6 small) with reading-order handling; vertical pages are detected
 automatically and routed to Tesseract vertical models with automatic language detection.
+Since 2026-12-06 (Actor build 0.0.5), pages detected as Japanese are routed to NDLOCR-Lite
+instead; "ours (v1.1)" below is the earlier pipeline without NDLOCR-Lite.
 
 ## Chinese pages (10 pages)
 
@@ -26,19 +28,21 @@ structure.
 
 ## Japanese pages (v2, 6 pages)
 
-| Category | ours | NDLOCR-Lite | Google Lens (zen-studio) | stfgdev | steadydata | gochujang (RapidOCR) | gochujang (tesseract, auto) | zenomastro |
-|---|---|---|---|---|---|---|---|---|
-| Japanese, horizontal | 1.9% | **1.3%** | 1.8% | 2.0% | 66.1% | 36.7%* | 74.0%* | 66.2% |
-| Japanese, vertical | 3.3% | **0.7%** | 2.3% | 18.8% | 92.6% | 85.0% | 98.3% | 98.8% |
-| **All Japanese** | 2.5% | **1.0%** | 2.0% | 9.1% | 77.3% | 57.2%* | 84.3%* | 80.0% |
+| Category | ours (NDLOCR-Lite for Japanese) | ours (v1.1) | NDLOCR-Lite alone | Google Lens (zen-studio) | stfgdev | steadydata | gochujang (RapidOCR) | gochujang (tesseract, auto) | zenomastro |
+|---|---|---|---|---|---|---|---|---|---|
+| Japanese, horizontal | **1.3%** | 1.9% | **1.3%** | 1.8% | 2.0% | 66.1% | 36.7%* | 74.0%* | 66.2% |
+| Japanese, vertical | **0.7%** | 3.3% | **0.7%** | 2.3% | 18.8% | 92.6% | 85.0% | 98.3% | 98.8% |
+| **All Japanese** | **1.0%** | 2.5% | **1.0%** | 2.0% | 9.1% | 77.3% | 57.2%* | 84.3%* | 80.0% |
 
 \* gochujang failed on `jp_h_00` in both engine modes (its language detection tried to load an
 Arabic model that is not installed), counted as 100%. On the other two horizontal pages its
 RapidOCR mode scores 1.3%.
 
-**NDLOCR-Lite is the most accurate engine on Japanese**, especially vertical text (0.7% vs ours
-3.3% and Google Lens 2.3%). It is free and runs on a CPU (about 4–6 s per page here). If your
-documents are Japanese, use it.
+**NDLOCR-Lite is the most accurate engine on Japanese**, especially vertical text (0.7% vs our
+earlier 3.3% and Google Lens 2.3%). It is free and runs on a CPU (about 4–6 s per page here). If
+your documents are Japanese, use it, directly or through a tool that wraps it. Our Actor now does
+the latter: its Japanese numbers are NDLOCR-Lite's (the small horizontal difference, 1.27% vs
+1.30%, is rounding-level), and all of the Japanese improvement comes from NDLOCR-Lite.
 
 NDLOCR-Lite is built for Japanese, and we report its Chinese results only for completeness:
 Traditional Chinese horizontal 5.8%, Simplified Chinese 26.2%, Traditional Chinese vertical 15.0%.
@@ -65,8 +69,9 @@ tables as a structure. It runs the images through Google's service.
 
 - Traditional Chinese vertical text: ours 2.3%; the best competitor (stfgdev) 18.8%; Google Lens
   36.6% on the tested page.
-- Japanese: NDLOCR-Lite is the most accurate (1.0%; vertical 0.7%), then Google Lens (2.0%) and
-  ours (2.5%); stfgdev matches us on horizontal pages but not on vertical ones (18.8% vs 3.3%).
+- Japanese: NDLOCR-Lite is the most accurate (1.0%; vertical 0.7%), ahead of Google Lens (2.0%)
+  and our earlier pipeline (2.5%). Our Actor routes Japanese pages to NDLOCR-Lite since
+  2026-12-06 and scores the same 1.0%. stfgdev scores 9.1%.
 - Tables: only ours returns rows and columns (CSV).
 
 ## Cost of the competitor runs
