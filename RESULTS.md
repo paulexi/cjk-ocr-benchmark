@@ -44,8 +44,8 @@ RapidOCR mode scores 1.3%.
 **NDLOCR-Lite is the most accurate engine on Japanese**, especially vertical text (0.7% vs our
 earlier 3.3% and Google Lens 2.3%). It is free and runs on a CPU (about 4–6 s per page here). If
 your documents are Japanese, use it, directly or through a tool that wraps it. Our Actor now does
-the latter: its Japanese numbers are NDLOCR-Lite's (the small horizontal difference, 1.27% vs
-1.30%, is rounding-level), and all of the Japanese improvement comes from NDLOCR-Lite.
+the latter: its Japanese numbers are identical to NDLOCR-Lite's (1.27% horizontal, 0.70%
+vertical), and all of the Japanese improvement comes from NDLOCR-Lite.
 
 NDLOCR-Lite is built for Japanese, and we report its Chinese results only for completeness:
 Traditional Chinese horizontal 5.8%, Simplified Chinese 26.2%, Traditional Chinese vertical 15.0%.
@@ -74,7 +74,7 @@ If you have a GPU, or can wait about a minute per page on a CPU, it is the stron
 option here for those two kinds of pages.
 
 Where it lost points: on two horizontal pages (tw_h_01, cn_h_01) it silently skipped one whole
-line of text (about 40 characters each), which is most of its error on horizontal Chinese.
+printed line of text (43–45 characters), which is nearly all of its error on horizontal Chinese.
 Nothing in the output marks the gap. On the Japanese pages, like the other engines, it modernised
 old-form kanji (隱 → 隠) and turned some old-orthography full-size kana into small ones (つ → っ).
 
