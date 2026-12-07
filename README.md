@@ -12,7 +12,11 @@ Chinese (18.8–99% vs 2.3%; Google Lens 36.6% on the tested page). On the 6 Jap
 the National Diet Library's open-source NDLOCR-Lite is the most accurate (1.0%; vertical 0.7%),
 ahead of Google Lens (2.0%) and our earlier pipeline (2.5%); the other Store Actors score 9–84%.
 Since 2026-12-06 our pipeline sends Japanese pages to NDLOCR-Lite and scores the same 1.0%.
-Full tables are in [`RESULTS.md`](RESULTS.md).
+Baidu's open-source PaddleOCR-VL 1.8, a vision-language model, is the most accurate on Traditional
+Chinese vertical text (0.1%) and tables (all cells exact), but it skipped whole lines on two
+horizontal pages and takes 60–150 s per page on a CPU; over all 16 pages it scores 0.9% against
+our 0.8%. Full tables and every engine's raw output we can reproduce are in
+[`RESULTS.md`](RESULTS.md) and `results/`.
 
 ## Try the pipeline
 
@@ -32,7 +36,9 @@ Disclosure: the Actor is published by the maintainers of this benchmark.
 - `ground_truth/` — exact text for each page (lines; table cells separated by tabs;
   vertical columns listed right-to-left).
 - `scripts/` — `gen.py` (generate pages), `run.py` (run engines, score CER), `summary.py`,
-  `score_outputs.py` (score any engine's output: a JSON file mapping page id to text).
+  `score_outputs.py` (score any engine's output: a JSON file mapping page id to text),
+  `run_paddleocr_vl.py` and `md_to_text.py` (PaddleOCR-VL run and markdown-to-text conversion).
+- `results/` — raw outputs of the engines we ran ourselves.
 
 ## Metric
 
@@ -54,6 +60,10 @@ Character error rate (CER) after NFKC normalization with all whitespace removed:
 Table cells are synthetic (random fragments of the Taiwan law text plus random numbers and dates).
 
 ## Changelog
+
+- **2026-12-08 — PaddleOCR-VL 1.8 added; raw outputs published.** Run locally on all 16 pages
+  (`scripts/run_paddleocr_vl.py`). Raw outputs for our pipeline, NDLOCR-Lite and PaddleOCR-VL are
+  now in `results/`.
 
 - **2026-12-06 — NDLOCR-Lite added.** Run locally on all 16 pages; best on Japanese.
   The Actor linked above now routes Japanese pages to NDLOCR-Lite (build 0.0.6) and scores the
