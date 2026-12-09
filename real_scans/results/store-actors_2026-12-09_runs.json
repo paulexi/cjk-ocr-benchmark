@@ -1,18 +1,23 @@
 {
  "stfgdev": [
-  "hpQFuctKdWQ9Ax9QG"
+  "hpQFuctKdWQ9Ax9QG",
+  "Ld1m1br7ZudcH7F52"
  ],
  "steadydata": [
-  "wiQcEhUA9JfUAY87Q"
+  "wiQcEhUA9JfUAY87Q",
+  "TkhkTam3Y5HB8hsK0"
  ],
  "zenomastro": [
-  "rfqwgpe4cYEfE1AS2"
+  "rfqwgpe4cYEfE1AS2",
+  "sAeQXFZu3tRFL7Bya"
  ],
  "gochujang-rapidocr": [
-  "7aO1Y8wy7bAiDXPWt"
+  "7aO1Y8wy7bAiDXPWt",
+  "iUS0s1qxpcmh9ne9d"
  ],
  "gochujang-tesseract": [
-  "5wJ6ITuEeYMgYDDak"
+  "5wJ6ITuEeYMgYDDak",
+  "gCPBWGSsIz6gtnFZj"
  ],
  "google-lens_zen-studio": [
   "GFq0xbG3HQTpaP6Ox",
@@ -21,6 +26,11 @@
   "KGNvoZfYyjDDw1uTI",
   "RRMM41zEXnwjwuUhF",
   "x5otMmlcRcnrMu8Bh",
-  "dKmjz0iTXX4FdFnA5"
- ]
+  "dKmjz0iTXX4FdFnA5",
+  "txX3yOIp5pL4aYF8Z",
+  "xvHQXRbbQy5trQCvx",
+  "7NH01sHAYa0eN8iVg",
+  "Gne0GpBqFEmsprncd"
+ ],
+ "note": "2026-12-09 runs: the 7 rs_* pages; 2026-12-10 runs: the 4 hd_* (held-out) pages, same inputs"
 }
