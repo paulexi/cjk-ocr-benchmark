@@ -1,0 +1,59 @@
+{
+ "stfgdev": {
+  "actor": "stfgdev/image-pdf-ocr",
+  "runIds": [
+   "6BR8d7KOrGDKFEPTa"
+  ]
+ },
+ "steadydata": {
+  "actor": "steadydata/image-ocr-text",
+  "runIds": [
+   "1k8E8cD6bQ9tfzee8",
+   "Tv73b7HrmCCdZ2p6v"
+  ]
+ },
+ "gochujang-tesseract": {
+  "actor": "gochujang/image-ocr-extractor (ocrEngine=tesseract)",
+  "runIds": [
+   "VqJcha5kF67hYwhDZ"
+  ]
+ },
+ "gochujang-rapidocr": {
+  "actor": "gochujang/image-ocr-extractor (ocrEngine=rapidocr)",
+  "runIds": [
+   "Wg6BDHZxToqOroyl5"
+  ]
+ },
+ "zenomastro": {
+  "actor": "zenomastro/image-ocr-text-extractor",
+  "runIds": [
+   "FhEZdmHOaX3VvMP93"
+  ]
+ },
+ "google-lens_zen-studio": {
+  "actor": "zen-studio/google-lens-ocr (language=zh)",
+  "runIds": [
+   "24kjgP7n8TnO4cBbt",
+   "EVgTzFuPDQ5Q3f00E",
+   "R6oVZdVyW8lLbNxiE",
+   "jZdW1fDZSVr1AsSoe",
+   "9xd37hphlUytQlVWJ",
+   "VjeKFwLFXdzEP9VeZ",
+   "moDXcKrBxHpMtFDEu",
+   "0nJTO9lYsLvEFvJFO",
+   "gguT7N8Mf6cTfOf2L",
+   "ZnMCpPjzIVajRZKQN",
+   "ZHCHjAcrnrMv9ckCy",
+   "TKKNYrLZG23j3RicO",
+   "Z2nw23t9O9CKDHy0W",
+   "fREP71C2wizrcVYp4",
+   "Ohq6M2nPRfsgoh9ng",
+   "qYDPITxcFqhZ5HaZ4",
+   "m8JkzhR3O5C1JlOfE",
+   "MYdTZBEpu7sreECec",
+   "dyNYkNxgE9hQkyag5",
+   "IGOwKbgZc2EMMrFEf"
+  ],
+  "note": "run Dzr1i3GqsVNA2Gfpn was started with the wrong image (jp_h_01) and is excluded; jp_h_02 rerun as IGOwKbgZc2EMMrFEf"
+ }
+}
