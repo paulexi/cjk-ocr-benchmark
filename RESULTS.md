@@ -55,7 +55,24 @@ order counts in this metric); its GUI has a separate table-structure feature tha
 The v2 horizontal pages include Mori Ogai in old-form kanji (爲, 隱, 奧); most of our remaining
 errors there are old forms read as their modern equivalents.
 
-## PaddleOCR-VL 1.8 (all 16 pages)
+## Modern Japanese pages (added 2026-12-09, 4 pages)
+
+Current statute text (所得税法, Income Tax Act), two horizontal and two vertical pages, generated
+with `scripts/gen_ja_modern.py` (same rendering and degradation as the other pages; sources in
+`ja_modern_sources.json`). The Store Actors and Google Lens have not been run on these pages yet;
+they will be added, with raw outputs saved, at the next rerun.
+
+| Category | ours (= NDLOCR-Lite for Japanese) | NDLOCR-Lite alone | PaddleOCR-VL 1.8 |
+|---|---|---|---|
+| Modern Japanese, horizontal | **0.1%** | **0.1%** | 1.1% |
+| Modern Japanese, vertical | **0.4%** | **0.4%** | **0.4%** |
+
+Modern text is much easier than the Meiji/Taisho pages for all three engines. PaddleOCR-VL's
+horizontal error is almost entirely one article heading that it output twice (jpm_h_01); the rest
+of its errors are the statute's full-size つ for the small っ (older statutes write あつた, なつた)
+turned into small ones. NDLOCR-Lite's errors are a few misread kanji (源泉 → 憲象 on jpm_v_00).
+
+## PaddleOCR-VL 1.8 (the original 16 pages)
 
 | Category | ours | PaddleOCR-VL 1.8 |
 |---|---|---|
@@ -112,12 +129,14 @@ and does not return tables as a structure. It runs the images through Google's s
 2026-12-05: about US$0.21 (stfgdev 16 pages; 4 Actors and Google Lens on the 6 Japanese v2 pages).
 2026-12-06: NDLOCR-Lite run locally, no cost.
 2026-12-08: PaddleOCR-VL 1.8 run locally, no cost.
+2026-12-09: modern Japanese pages, all three local engines, no cost.
 
 ## Raw outputs
 
 `results/` holds every engine's raw text for the runs we can reproduce: our pipeline
 (`ours_build-0.0.6_*.json`), NDLOCR-Lite and PaddleOCR-VL 1.8 (JSON for scoring, plus the
-original markdown in `paddleocr-vl-1.8_markdown/`). Rescore with
+original markdown in `paddleocr-vl-1.8_markdown/`). Each file covers all 20 pages; the four
+modern Japanese pages were added to the same files on 2026-12-09. Rescore with
 `python scripts/score_outputs.py results/<file>.json`.
 The Store Actor and Google Lens outputs from 2026-11-27 and 2026-12-05 were scored directly and
 not saved; we will save them the next time those tools are rerun.
