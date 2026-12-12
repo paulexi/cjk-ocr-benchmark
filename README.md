@@ -34,7 +34,11 @@ installing anything:
 (pay per page; files are processed inside the run and never sent to a third-party OCR service).
 A ready-made example runs two of the vertical pages from this benchmark:
 [examples](https://apify.com/domiq/cjk-document-ocr/examples).
-Disclosure: the Actor is published by the maintainers of this benchmark.
+The OCR code itself is open source (Apache-2.0) at
+[github.com/paulexi/cjk-ocr](https://github.com/paulexi/cjk-ocr), with a
+[Colab notebook](https://colab.research.google.com/github/paulexi/cjk-ocr/blob/main/demo.ipynb) to try it
+on your own pages in the browser.
+Disclosure: the Actor and that code are published by the maintainers of this benchmark.
 
 ## Contents
 
