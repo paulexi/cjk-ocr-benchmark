@@ -51,6 +51,8 @@ Disclosure: the Actor is published by the maintainers of this benchmark.
 - `real_scans/` — 11 real scans (`images/`), their ground truth from Wikisource (`ground_truth/`),
   sources with Wikisource page and revision IDs (`sources.json`) and every engine's raw output
   (`results/`), added 2026-12-10. `scripts/build_real_scans.py` rebuilds the pages.
+- `docs/demo_vertical_zh.jpg` — the text block of `real_scans/images/rs_tw_vc_00_scan.jpg`, cropped
+  and downscaled, used as an illustration.
 
 ## Metric
 
